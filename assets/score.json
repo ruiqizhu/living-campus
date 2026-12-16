@@ -1,0 +1,235 @@
+{
+    "license": "CC0 1.0",
+    "library": "Versilian Studios Chamber Orchestra 2 Community Edition",
+    "repository": "https://github.com/sgossner/VSCO-2-CE",
+    "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+    "notes": [
+        {
+            "file": "Strings/Cello Section/susvib/susvib_E1_v1_1.wav",
+            "sha": "fcd27d29a8c0d520539cef6aad659bf9006ae730",
+            "instrument": "cello",
+            "pitch": 40,
+            "offset": 0,
+            "frames": 129600
+        },
+        {
+            "file": "Strings/Cello Section/susvib/susvib_G1_v1_1.wav",
+            "sha": "42a2731d11a4749c3026f0618e21a8c9370c2024",
+            "instrument": "cello",
+            "pitch": 43,
+            "offset": 129600,
+            "frames": 129600
+        },
+        {
+            "file": "Strings/Cello Section/susvib/susvib_B1_v1_1.wav",
+            "sha": "d6a4a2d1a688c6ccb4e1e1a56b878c9c93df468b",
+            "instrument": "cello",
+            "pitch": 47,
+            "offset": 259200,
+            "frames": 129600
+        },
+        {
+            "file": "Strings/Cello Section/susvib/susvib_D2_v1_1.wav",
+            "sha": "8076f809d4f6a8057f3835e12d22751a25e39252",
+            "instrument": "cello",
+            "pitch": 50,
+            "offset": 388800,
+            "frames": 129600
+        },
+        {
+            "file": "Strings/Cello Section/susvib/susvib_A2_v1_1.wav",
+            "sha": "76df6b474aff133b2ac9d96bf2466cb6fd865c72",
+            "instrument": "cello",
+            "pitch": 57,
+            "offset": 518400,
+            "frames": 129600
+        },
+        {
+            "file": "Strings/Cello Section/susvib/susvib_C3_v1_1.wav",
+            "sha": "73ccb5dc2cc2a07926a1c41aa3c5621b19f420bf",
+            "instrument": "cello",
+            "pitch": 60,
+            "offset": 648000,
+            "frames": 129600
+        },
+        {
+            "file": "Strings/Viola Section/susvib/ViolaEns_susvib_G2_v1_1.wav",
+            "sha": "7c6dbafbe1f5de539b5861515f1bf39987e354cb",
+            "instrument": "viola",
+            "pitch": 55,
+            "offset": 777600,
+            "frames": 129600
+        },
+        {
+            "file": "Strings/Viola Section/susvib/ViolaEns_susvib_D3_v1_1.wav",
+            "sha": "9a3a65b93d871964a666d6a86deec4d29425d828",
+            "instrument": "viola",
+            "pitch": 62,
+            "offset": 907200,
+            "frames": 129600
+        },
+        {
+            "file": "Strings/Viola Section/susvib/ViolaEns_susvib_F3_v1_1.wav",
+            "sha": "f9e0fa27802046cf9ed1e6b5625b6a815b3c09e8",
+            "instrument": "viola",
+            "pitch": 65,
+            "offset": 1036800,
+            "frames": 129600
+        },
+        {
+            "file": "Strings/Viola Section/susvib/ViolaEns_susvib_A3_v1_1.wav",
+            "sha": "a57d0e5e328257ef14a3dd09b1debea045671527",
+            "instrument": "viola",
+            "pitch": 69,
+            "offset": 1166400,
+            "frames": 129600
+        },
+        {
+            "file": "Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav",
+            "sha": "996ca7e6b1d9541d2f2fd7f53ba88294693893e7",
+            "instrument": "violin",
+            "pitch": 66,
+            "offset": 1296000,
+            "frames": 129600
+        },
+        {
+            "file": "Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav",
+            "sha": "6d81fcafba04ca992a8b85665a56e60337929ce0",
+            "instrument": "violin",
+            "pitch": 72,
+            "offset": 1425600,
+            "frames": 129600
+        },
+        {
+            "file": "Strings/Violin Section/susVib/VlnEns_susVib_E4_v1.wav",
+            "sha": "838b43d3c9e763898817869d411ab26463b7464f",
+            "instrument": "violin",
+            "pitch": 76,
+            "offset": 1555200,
+            "frames": 129600
+        },
+        {
+            "file": "Strings/Violin Section/susVib/VlnEns_susVib_G4_v1.wav",
+            "sha": "81d3994ebbf467cbbc88bb2d2ad0dd94d96e7e04",
+            "instrument": "violin",
+            "pitch": 79,
+            "offset": 1684800,
+            "frames": 129600
+        },
+        {
+            "file": "Strings/Harp/KSHarp_A2_mf.wav",
+            "sha": "265383d75cb23b2882ca297e6c50908e3ec8247a",
+            "instrument": "harp",
+            "pitch": 44.94,
+            "offset": 1814400,
+            "frames": 91200
+        },
+        {
+            "file": "Strings/Harp/KSHarp_E3_mf.wav",
+            "sha": "5c6c7410ae0ff7800214931f9db9a7f52db5987e",
+            "instrument": "harp",
+            "pitch": 51.9,
+            "offset": 1905600,
+            "frames": 91200
+        },
+        {
+            "file": "Strings/Harp/KSHarp_B3_mf.wav",
+            "sha": "8d06cd55bc871d19f25a2bb1b56c7a567aabbc6b",
+            "instrument": "harp",
+            "pitch": 58.9,
+            "offset": 1996800,
+            "frames": 91200
+        },
+        {
+            "file": "Strings/Harp/KSHarp_D4_mf.wav",
+            "sha": "342eec5072e2c0a7fb7cb03b6f5b46d84ed6ac69",
+            "instrument": "harp",
+            "pitch": 61.9,
+            "offset": 2088000,
+            "frames": 91200
+        },
+        {
+            "file": "Strings/Harp/KSHarp_A4_mf.wav",
+            "sha": "acbece38a84e886cb5516e0f29d6ff5d38900fe1",
+            "instrument": "harp",
+            "pitch": 68.93,
+            "offset": 2179200,
+            "frames": 67680
+        },
+        {
+            "file": "Strings/Harp/KSHarp_E5_mf.wav",
+            "sha": "20675907d698db011d0c8bc72cf9af4e7a1ac971",
+            "instrument": "harp",
+            "pitch": 75.93,
+            "offset": 2246880,
+            "frames": 67680
+        },
+        {
+            "file": "Keys/Upright Piano/Player_dyn1_rr1_016.wav",
+            "sha": "480e9d56f8cfaefde9be4a7f9bde2b01ac3d100f",
+            "instrument": "piano",
+            "pitch": 53,
+            "offset": 2314560,
+            "frames": 91200
+        },
+        {
+            "file": "Keys/Upright Piano/Player_dyn1_rr1_020.wav",
+            "sha": "084b3f131592beecd311b309e6c5f42190653f4f",
+            "instrument": "piano",
+            "pitch": 61,
+            "offset": 2405760,
+            "frames": 91200
+        },
+        {
+            "file": "Keys/Upright Piano/Player_dyn1_rr1_024.wav",
+            "sha": "6350b1cf0a614fe0920ad212e807d4575fcf71bd",
+            "instrument": "piano",
+            "pitch": 69,
+            "offset": 2496960,
+            "frames": 67680
+        },
+        {
+            "file": "Keys/Upright Piano/Player_dyn1_rr1_028.wav",
+            "sha": "c371f48ff5e5a675a0d91d0e7060e79322adfc2e",
+            "instrument": "piano",
+            "pitch": 77,
+            "offset": 2564640,
+            "frames": 67680
+        },
+        {
+            "file": "Brass/F Horn/sus/MOHorn_sus_A2_v1_1.wav",
+            "sha": "d358aadfb3bb1e0f28ab742d96f5418dc750057b",
+            "instrument": "horn",
+            "pitch": 57,
+            "offset": 2632320,
+            "frames": 129600
+        },
+        {
+            "file": "Brass/F Horn/sus/MOHorn_sus_C3_v1_1.wav",
+            "sha": "e53d2d03f0902c9f3a6add7c6bf51122bcc7d573",
+            "instrument": "horn",
+            "pitch": 60,
+            "offset": 2761920,
+            "frames": 129600
+        },
+        {
+            "file": "Woodwinds/Flute/susNV/LDFlute_susNV_A3_v1_1.wav",
+            "sha": "b690a4d0006b73699176dd2fab82a9249966e33b",
+            "instrument": "flute",
+            "pitch": 69,
+            "offset": 2891520,
+            "frames": 129600
+        },
+        {
+            "file": "Woodwinds/Flute/susNV/LDFlute_susNV_E4_v1_1.wav",
+            "sha": "3f351c4623be881464381ac8de2c3cfef99ac646",
+            "instrument": "flute",
+            "pitch": 76,
+            "offset": 3021120,
+            "frames": 129600
+        }
+    ],
+    "rate": 24000,
+    "format": "mono signed 16-bit LE",
+    "sha256": "0842e2576adede994e4bc6ac803ff465a5a05e015f0ebcba787a280270612113"
+}

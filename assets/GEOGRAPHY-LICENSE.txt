@@ -1,0 +1,17 @@
+Geographic database: Copyright OpenStreetMap contributors.
+
+Content/Data/Geography/campus.json and osm-source.json form a derived geographic
+database available under the Open Data Commons Open Database License 1.0:
+https://opendatacommons.org/licenses/odbl/1-0/
+https://www.openstreetmap.org/copyright
+
+Attribution must accompany map displays and produced works. Preserve this notice
+and the source IDs and versions when sharing the database. Distribute adapted
+databases under ODbL 1.0 and make the applicable database available when required
+by that license. Before public release, publish this directory or a compliant
+download offer; the present repository is private and is not a public offer.
+
+The runtime-generated map and L_CampusReference are schematic produced works
+based on that database. Original application code is separate from the geographic
+database. CMU maps and photographs are reference links only; they are not bundled
+or licensed here. No university endorsement is claimed.

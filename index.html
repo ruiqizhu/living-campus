@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+        <meta name="theme-color" content="#332b23" />
+        <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%239d3325' width='32' height='32' rx='7'/%3E%3Cpath d='M4 12l12-7 12 7H4zm1 13h22M9 14v9m7-9v9m7-9v9' fill='%23fff1cf' stroke='%23fff1cf' stroke-width='2'/%3E%3C/svg%3E" />
+        <meta
+            name="description"
+            content="Tour Carnegie Mellon’s Pittsburgh campus in 3D, walk the lawns and discover the stories behind 17 landmarks."
+        />
+        <title>Living Campus · Carnegie Mellon</title>
+      <script type="module" crossorigin src="./assets/index-AHjvwq9_.js"></script>
+      <link rel="modulepreload" crossorigin href="./assets/renderer-CLvnZZeq.js">
+      <link rel="stylesheet" crossorigin href="./assets/index-Bof72OHi.css">
+    </head>
+    <body data-view="walk">
+        <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <symbol id="i-tower" viewBox="0 0 40 44">
+                <g
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                >
+                    <path
+                        d="M5 40h30M8 36h24M10 36V22l-2-2h24l-2 2v14M12 20V9l-2-2h20l-2 2v11M13 4h14M16 10v7m4-7v7m4-7v7M14 36v-9a2 2 0 0 1 4 0v9m4 0v-9a2 2 0 0 1 4 0v9"
+                    />
+                </g>
+            </symbol>
+            <symbol id="i-cube" viewBox="0 0 24 24">
+                <path d="M12 2 2.8 7v10l9.2 5 9.2-5V7L12 2Zm0 20V12m-9.2-5 9.2 5 9.2-5M7.4 4.5l9.2 5" />
+            </symbol>
+            <symbol id="i-walk" viewBox="0 0 24 24">
+                <circle cx="13.5" cy="4" r="2" />
+                <path d="m5 13 1.5-4 5-2 3.5 5 4 1m-7.5-6L10 14l4.2 3 1.6 5M5 22l4-4 1-4" />
+            </symbol>
+            <symbol id="i-network" viewBox="0 0 24 24">
+                <circle cx="5" cy="7" r="3" />
+                <circle cx="18" cy="4" r="2.5" />
+                <circle cx="9" cy="19" r="2.5" />
+                <circle cx="20" cy="15" r="2.5" />
+                <path d="m8 6 7.5-1.5M6 10l2 6.5m3-1 5.5-9.25M11.5 18l6-2.2" />
+            </symbol>
+            <symbol id="i-route" viewBox="0 0 24 24">
+                <circle cx="5" cy="18" r="2.6" />
+                <circle cx="19" cy="6" r="2.6" />
+                <path d="M7.6 18H17a3 3 0 1 0 0-6H7a3 3 0 1 1 0-6h9.4" />
+            </symbol>
+            <symbol id="i-book" viewBox="0 0 24 24">
+                <path d="M12 6Q8 3 2 4.5v14Q8 17 12 20q4-3 10-1.5v-14Q16 3 12 6Zm0 0v14" />
+            </symbol>
+            <symbol id="i-places" viewBox="0 0 24 24">
+                <path d="M3 9h18L12 3 3 9Zm2 3v6m4.5-6v6m5-6v6m4.5-6v6M2 21h20" />
+            </symbol>
+            <symbol id="i-volume" viewBox="0 0 24 24">
+                <path d="M2 9h4l5-4v14l-5-4H2zM15 8q4 4 0 8m3-11q7 7 0 14" />
+            </symbol>
+            <symbol id="i-mute" viewBox="0 0 24 24"><path d="M2 9h4l5-4v14l-5-4H2zM16 9l6 6m0-6-6 6" /></symbol>
+            <symbol id="i-sliders" viewBox="0 0 24 24">
+                <path d="M3 7h4m5 0h9M3 17h9m5 0h4" />
+                <circle cx="9.5" cy="7" r="2.5" />
+                <circle cx="14.5" cy="17" r="2.5" />
+            </symbol>
+            <symbol id="i-sun" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="4.6" />
+                <path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.2 2.2M18 18l2 2M4 20l2-2M18 6l2-2" />
+            </symbol>
+            <symbol id="i-golden" viewBox="0 0 24 24">
+                <path d="M2 17h20M6 21h12m-12-4a6 6 0 0 1 12 0m-6-9V4M5 11 2.5 8.5M19 11l2.5-2.5" />
+            </symbol>
+            <symbol id="i-moon" viewBox="0 0 24 24">
+                <path d="M20.8 14.5A9.3 9.3 0 0 1 9.5 3.2a9.2 9.2 0 1 0 11.3 11.3ZM17 3v5m-2.5-2.5h5" />
+            </symbol>
+            <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" /></symbol>
+            <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+            <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" /></symbol>
+            <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" /></symbol>
+            <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" /></symbol>
+            <symbol id="i-focus" viewBox="0 0 24 24">
+                <path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4" />
+                <circle cx="12" cy="12" r="3" />
+            </symbol>
+            <symbol id="i-camera" viewBox="0 0 24 24">
+                <path d="M4 7h4l2-3h4l2 3h4a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z" />
+                <circle cx="12" cy="13" r="4" />
+            </symbol>
+            <symbol id="i-help" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9.7" />
+                <path d="M9 9a3 3 0 1 1 4.5 2.6q-1.5.9-1.5 2.2M12 17h.01" />
+            </symbol>
+        </svg>
+        <canvas
+            id="world"
+            aria-label="Walk with WASD or arrows, drag to look, scroll to zoom. Press J for your journal, V for the map and M for music."
+            tabindex="0"
+        ></canvas>
+        <div id="pins" aria-label="Campus landmarks"></div>
+        <div id="hud">
+            <header>
+                <button class="brand surface" id="home" aria-label="Campus menu" title="Campus menu (Esc)">
+                    <span class="seal"
+                        ><svg><use href="#i-tower" /></svg
+                    ></span>
+                    <span><span class="map-title">Living Campus</span><span id="walk-place">The Fence</span><small>Carnegie Mellon</small></span>
+                </button>
+                <div class="mode surface" role="group" aria-label="Explore in 3D or on foot">
+                    <button id="aerial" aria-pressed="true">
+                        <svg><use href="#i-cube" /></svg>Campus<span class="wide"> view</span>
+                    </button>
+                    <button id="walk" aria-pressed="false">
+                        <svg><use href="#i-walk" /></svg>Walk
+                    </button>
+                </div>
+                <div class="tools">
+                    <button class="surface" id="catalog" aria-label="Landmark guide" title="Landmark guide and entrances">
+                        <svg><use href="#i-places" /></svg><span class="wide">Landmarks</span
+                        ><b id="progress">0/17</b>
+                    </button>
+                    <div class="surface utilities">
+                        <button
+                            id="journal"
+                            title="Field journal and quests (J)"
+                            aria-label="Field journal"
+                            aria-keyshortcuts="J"
+                        >
+                            <svg><use href="#i-book" /></svg><span>Journal</span>
+                        </button>
+                        <button id="weather" aria-label="Sky and seasons" title="Sky and seasons (Y)"><svg><use href="#i-sun"/></svg></button>
+                        <button
+                            id="sound"
+                            role="switch"
+                            aria-checked="false"
+                            title="Campus sound (M)"
+                            aria-label="Music and campus sound"
+                        >
+                            <svg><use href="#i-mute" /></svg>
+                        </button>
+                        <button id="settings" title="Settings" aria-label="Settings">
+                            <svg><use href="#i-sliders" /></svg>
+                        </button>
+                        <button id="help" title="Controls and credits (?)" aria-label="Help and controls">
+                            <svg><use href="#i-help" /></svg>
+                        </button>
+                    </div>
+                </div>
+            </header>
+            <section id="stop" class="surface" aria-label="Selected landmark">
+                <div class="row">
+                    <button id="tours" title="Choose a tour">
+                        <svg><use href="#i-route" /></svg><span id="trail-name">Campus highlights</span
+                        ><svg><use href="#i-down" /></svg>
+                    </button>
+                    <div class="pages">
+                        <button id="prev" aria-label="Previous stop">
+                            <svg><use href="#i-next" /></svg>
+                        </button>
+                        <span id="counter"></span>
+                        <button id="next" aria-label="Next stop">
+                            <svg><use href="#i-next" /></svg>
+                        </button>
+                    </div>
+                </div>
+                <div aria-live="polite">
+                    <h1 id="title">The Fence</h1>
+                    <div id="headline"></div>
+                </div>
+                <div class="actions">
+                    <button class="primary" id="visit">
+                        <svg><use href="#i-walk" /></svg>Walk here
+                    </button>
+                    <button id="story">
+                        <svg><use href="#i-book" /></svg>Read story
+                    </button>
+                </div>
+            </section>
+            <div id="right-tools">
+                <button id="north" class="surface" aria-label="Face north" title="Face north">
+                    <span>N</span>
+                    <svg viewBox="0 0 24 24" id="needle">
+                        <path fill="#bd2431" d="M12 0 7 13l5-2 5 2Z" />
+                        <path fill="#344144" d="M12 24 7 11l5 2 5-2Z" />
+                    </svg>
+                </button>
+                <div class="zoom surface">
+                    <button id="zoom-in" aria-label="Zoom in" title="Zoom in">
+                        <svg><use href="#i-plus" /></svg>
+                    </button>
+                    <button id="zoom-out" aria-label="Zoom out" title="Zoom out">
+                        <svg><use href="#i-minus" /></svg>
+                    </button>
+                    <button id="reset" aria-label="Reset view" title="Reset view">
+                        <svg><use href="#i-focus" /></svg>
+                    </button>
+                </div>
+                <button
+                    id="network"
+                    class="surface"
+                    aria-pressed="false"
+                    aria-label="Show all tour connections"
+                    title="Show all tour connections"
+                >
+                    <svg><use href="#i-network" /></svg>
+                </button>
+                <button id="photo" class="surface" aria-label="Photo mode" title="Photo mode (P)">
+                    <svg><use href="#i-camera" /></svg>
+                </button>
+            </div>
+            <div class="bottom">
+                <div class="times surface" role="group" aria-label="Time of day">
+                    <button data-time="day" aria-label="Day">
+                        <svg><use href="#i-sun" /></svg><span>Day</span>
+                    </button>
+                    <button data-time="golden" aria-label="Golden hour">
+                        <svg><use href="#i-golden" /></svg><span>Golden hour</span>
+                    </button>
+                    <button data-time="night" aria-label="Night">
+                        <svg><use href="#i-moon" /></svg><span>Night</span>
+                    </button>
+                </div>
+            </div>
+            <button id="minimap" class="surface" aria-label="Show the whole campus on the minimap" title="Show the whole campus on the minimap">
+                <canvas id="map" width="420" height="420" aria-hidden="true"></canvas>
+                <span aria-hidden="true">N ↑</span>
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10"/><path class="plus" d="M10 5v10"/></svg>
+            </button>
+            <div id="location" class="surface"><small>On foot</small><strong></strong></div>
+            <div id="walk-keys" class="surface">
+                <span><kbd>WASD</kbd> Move</span><span>Drag to look</span><span><kbd>V</kbd> Map</span>
+            </div>
+            <aside id="guided" hidden aria-label="Guided tour"></aside>
+            <button id="tracking" hidden title="Open the tracked activity">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 21 22l-9-5-9 5Z"/></svg>
+                <span><small></small><b></b><span></span></span>
+            </button>
+            <button id="chat" hidden><kbd>C</kbd><span>Talk</span></button>
+            <button id="bench-action" hidden><kbd>H</kbd> Sit on bench</button>
+            <button id="inside" hidden><kbd>I</kbd> Floor plan &amp; exit</button>
+            <button id="interaction" hidden><kbd>E</kbd><span id="interact-label"></span></button>
+            <div id="touch-controls">
+                <div class="dpad">
+                    <button data-key="KeyW" aria-label="Move forward">↑</button
+                    ><button data-key="KeyA" aria-label="Move left">←</button
+                    ><button data-key="KeyS" aria-label="Move backward">↓</button
+                    ><button data-key="KeyD" aria-label="Move right">→</button>
+                </div>
+                <button id="touch-jump" aria-label="Jump">Jump</button>
+            </div>
+            <div id="listen" aria-label="Sound choice" class="surface">
+                <button id="play-score"><svg><use href="#i-volume"/></svg> Play music</button>
+                <button id="quiet" aria-label="Continue in silence" title="Continue in silence"><svg><use href="#i-close"/></svg></button>
+            </div>
+            <div id="credits">
+                <a href="./assets/GEOGRAPHY-LICENSE.txt" target="_blank" rel="noopener"
+                    >© OpenStreetMap contributors</a
+                >
+                · USGS 3DEP · <button id="about">Sources</button>
+            </div>
+            <div id="toast" role="status"></div>
+        </div>
+        <div id="capture" hidden>
+            <button class="surface" id="save-photo">Save photo</button>
+            <div class="surface" id="card-tools" hidden>
+                <select id="card-stamp" aria-label="Postcard stamp"></select>
+                <button id="save-card">Save postcard</button>
+            </div>
+            <button class="surface" id="exit-photo">Exit photo mode</button>
+        </div>
+        <dialog id="dialog" aria-labelledby="dialog-title">
+            <button id="close-dialog" aria-label="Close dialog">
+                <svg><use href="#i-close" /></svg>
+            </button>
+            <div class="eyebrow" id="dialog-label"></div>
+            <h2 id="dialog-title"></h2>
+            <div id="dialog-body"></div>
+        </dialog>
+        <div id="overlay">
+            <span class="seal"
+                ><svg><use href="#i-tower" /></svg
+            ></span>
+            <h2>Living Campus</h2>
+            <div class="eyebrow">Carnegie Mellon</div>
+            <div id="arrival-art" class="panorama"></div>
+            <div class="track"><div id="load-fill"></div></div>
+            <div id="load-status" role="status">Loading the 3D campus…</div>
+            <button class="primary" id="reload" hidden>Try again</button>
+            <a id="lighter" href="?lite=1" hidden>Use lighter graphics</a>
+        </div>
+    </body>
+</html>
