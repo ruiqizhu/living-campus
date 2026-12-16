@@ -10,7 +10,32 @@
             content="Tour Carnegie Mellon’s Pittsburgh campus in 3D, walk the lawns and discover the stories behind 17 landmarks."
         />
         <title>Living Campus · Carnegie Mellon</title>
-      <script type="module" crossorigin src="./assets/index-AHjvwq9_.js"></script>
+        <script>
+            // Keep a failed initial module request from leaving a permanent loading screen.
+            // Only a fresh visit can auto-reload. A second failure offers a manual retry.
+            window.addEventListener('error', function onBootError(event) {
+                const script = event.target;
+                if (!(script instanceof HTMLScriptElement) || script.type !== 'module' || !script.src) return;
+                window.removeEventListener('error', onBootError, true);
+                function recover() {
+                    const status = document.getElementById('load-status');
+                    const retry = document.getElementById('reload');
+                    if (!status || !retry || document.getElementById('overlay').hidden) return;
+                    retry.hidden = false;
+                    retry.onclick = () => location.reload();
+                    if (performance.getEntriesByType('navigation')[0]?.type === 'navigate') {
+                        status.textContent = 'Connection interrupted. Reconnecting…';
+                        setTimeout(() => location.reload(), 1200);
+                    } else {
+                        status.textContent = 'Could not download the game. Check your connection and try again.';
+                    }
+                }
+                if (document.readyState === 'loading') {
+                    document.addEventListener('DOMContentLoaded', recover, { once: true });
+                } else recover();
+            }, true);
+        </script>
+      <script type="module" crossorigin src="./assets/index-BlTMB4Bk.js"></script>
       <link rel="modulepreload" crossorigin href="./assets/renderer-CLvnZZeq.js">
       <link rel="stylesheet" crossorigin href="./assets/index-Bof72OHi.css">
     </head>
